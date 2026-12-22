@@ -1,0 +1,9 @@
+{
+  "short_name": "Laboratorio",
+  "name": "Laboratorio Programación Web II",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1f5673",
+  "background_color": "#ffffff"
+}
